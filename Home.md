@@ -6,4 +6,4 @@ the implementation of microservices in conjunction with Domain Driven Design.
 ## Documentation: 
 *   [Tutorials](tutorials/README.md)
 *   [Reference guide](https://repplix.github.io/Jexxa/jexxa_reference.html)    
-*   [Architecture of Jexxa](https://repplix.github.io/Jexxa/jexxa_architecture.html)
+*   [Architecture of Jexxa](https://github.com/repplix/Jexxa/wiki/Architecture)
